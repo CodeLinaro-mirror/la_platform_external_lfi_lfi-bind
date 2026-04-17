@@ -9,13 +9,13 @@ third_party {
   last_upgrade_date {
     year: 2026
     month: 4
-    day: 2
+    day: 17
   }
   homepage: "https://github.com/lfi-project/lfi-bind"
   identifier {
     type: "Git"
     value: "https://github.com/lfi-project/lfi-bind"
-    version: "202e101dc1190a40a809be104787ba990f2bc1dd"
+    version: "486c721ad6a3cf06cca62dbcb2fdd5e398313b26"
     primary_source: true
   }
 }
