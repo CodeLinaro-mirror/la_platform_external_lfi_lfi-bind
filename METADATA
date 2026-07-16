@@ -8,14 +8,14 @@ third_party {
   license_type: NOTICE
   last_upgrade_date {
     year: 2026
-    month: 4
-    day: 17
+    month: 7
+    day: 15
   }
   homepage: "https://github.com/lfi-project/lfi-bind"
   identifier {
     type: "Git"
     value: "https://github.com/lfi-project/lfi-bind"
-    version: "486c721ad6a3cf06cca62dbcb2fdd5e398313b26"
+    version: "9db58a6fe751cb3d708fe865eeb32cb3c6111463"
     primary_source: true
   }
 }
